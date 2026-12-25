@@ -5,7 +5,6 @@
 # Library Final Project
 
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-257de0) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-008a17)
-(https://github.com/AmandaRezquita/Library-Final-Project/actions/workflows/verify.yml/badge.svg)](https://github.com/AmandaRezquita/Library-Final-Project/actions/workflows/verify.yml)
 
 ![Package dependencies](docs/assets/architecture.png)
 
