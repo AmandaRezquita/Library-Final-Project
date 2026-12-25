@@ -6,8 +6,6 @@
 
 ![Java 17+](https://img.shields.io/badge/Java-17%2B-257de0) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-008a17) [![verify](https://github.com/AmandaRezquita/Library-Final-Project/actions/workflows/verify.yml/badge.svg)](https://github.com/AmandaRezquita/Library-Final-Project/actions/workflows/verify.yml)
 
-**Algodat** is a Java 17 library of data structures and algorithms in which every part is built from its own parts. Dijkstra runs on Algodat's priority queue, Kruskal sorts with Algodat's merge sort, and no library class uses a collection from `java.util`.
-
 ![Package dependencies](docs/assets/architecture.png)
 
 - **One template, four lists.** All CRUD code exists once; each list type adds three small methods.
